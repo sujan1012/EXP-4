@@ -57,7 +57,9 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier with filter
 
-<img width="921" height="282" alt="image" src="https://github.com/user-attachments/assets/f6292ffb-6882-4cb5-b1c1-0093e057aec7" />
+<img width="1227" height="602" alt="image" src="https://github.com/user-attachments/assets/4c77f46a-180a-4f81-85bf-e5c699985eba" />
+
+
 
 
 **Figure 2:** Half wave rectifier with filter
@@ -89,7 +91,8 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 **Figure 5:** Proteus waveform – half wave rectifier without filter
 
 ### Half wave rectifier with filter – waveform
-<img width="717" height="560" alt="image" src="https://github.com/user-attachments/assets/cabdcbcb-1b44-427a-9101-66bc253f5f63" />
+<img width="625" height="1280" alt="image" src="https://github.com/user-attachments/assets/420b37c0-43ef-4649-9245-25b6f91b4218" />
+
 <img width="933" height="578" alt="image" src="https://github.com/user-attachments/assets/a8a756a1-9b46-4123-9de7-889b12183376" />
 
 
